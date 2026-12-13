@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; base-uri 'none'; script-src 'self' blob:; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'self'; form-action 'none'"
+    />
+    <title>Private preview</title>
+    <style>
+      body {
+        background: #0d0c0f;
+        color: #f4efe9;
+        margin: 0;
+      }
+      #locked {
+        min-height: 95svh;
+        display: grid;
+        align-content: center;
+        justify-items: center;
+        text-align: center;
+        padding: 0 24px;
+        font: 16px/1.8 system-ui;
+      }
+      #locked b {
+        font: italic 34px Georgia;
+        color: #dc899b;
+      }
+      #locked small {
+        color: #baafb4;
+      }
+    </style>
+    <script defer src="./unlock.js"></script>
+  </head>
+  <body>
+    <div id="root">
+      <div id="locked">
+        <b>Private preview</b>
+        <p id="info" role="status">กรุณาเปิดด้วยลิงก์เชิญฉบับเต็ม</p>
+        <small>Open the full invitation link to view this page.</small>
+        <noscript>JavaScript is required.</noscript>
+      </div>
+    </div>
+  </body>
+</html>
